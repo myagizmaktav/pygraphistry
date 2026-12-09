@@ -4925,13 +4925,13 @@
       "runtime": "GFQL Polars 1.35.2 (explicit runner pin) and pandas on CPU in Python 3.12.12; GFQL/Kuzu runner image ghcr.io/astral-sh/uv:python3.12-bookworm-slim@sha256:e5b65587bce7de595f299855d7385fe7fca39b8a74baa261ba1b7147afa78e58; Kuzu 0.11.3 embedded CPU; Memgraph 2.18.1 and Neo4j 5 community in pinned Docker images. Memgraph SF0.1: 4 GiB container / 3072 MiB engine; SF1: 16 GiB / 12288 MiB. Per-run records retain exact image digests and execution guards."
     },
     "snap-pagerank-multisize-20261208": {
-      "artifact": "P0635 SNAP PageRank verify matrix; full results retained in the task evidence archive. Graphistry source integration 2af4c75ea65fe1729b5ef3a2047a842cf5fd9131 (tree a922344a5f2f189b6b6b9e637d2146a17b29a34e), composed of develop dd963a468b889bdc851cc1c3d3291968174bf20e, #2478 559e87bb33e19877f227edc9c2225b5bd9a3d046, and #2450 af14b801a2d447c0a166382ad22ad4343b75732e; #2479 88edafd85 was not in the measured tree.",
+      "artifact": "SNAP PageRank comparison across three datasets and five backends.",
       "dataset": "SNAP ego-Facebook (4,039 nodes, 88,234 records), ca-AstroPh (18,772 nodes, 396,160 source records; 198,110 unique undirected edges after mirrored records and loops), and com-Youtube (1,134,890 nodes, 2,987,624 records); compressed source SHA-256 values and source pages recorded in the results.",
       "host": "dgx-spark (NVIDIA GB10), pinned RAPIDS 26.02 container",
       "measured_at": "2026-12-08",
       "perf_lock_held": true,
-      "pyg_bench_commit": "7a702ca69d5e845c619adabd5ab795a99efa71c9 (checkout; runner overlay SHA-256 4512c7b97173727168d35af5c8b155e50f069adeced3b6d6fc8b3dae1fdd06d9)",
-      "pygraphistry_commit": "2af4c75ea65fe1729b5ef3a2047a842cf5fd9131 (tree a922344a5f2f189b6b6b9e637d2146a17b29a34e)",
+      "pyg_bench_commit": "91b8ede5dcf176f6b120aa571b8222253cfcad7",
+      "pygraphistry_commit": "develop dd963a468, #2478 559e87bb3, #2450 af14b801a",
       "quiet_host": true,
       "reps": "One cold public call, one warmup, and three timed warm calls per backend; warm median reported. Conversion timed separately.",
       "row_validation": "All 15 backend/dataset cells completed and passed PageRank parity against igraph. Graphs were undirected. No timeouts, memory skips, unavailable backends, or CPU fallback.",

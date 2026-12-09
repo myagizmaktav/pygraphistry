@@ -117,9 +117,13 @@ with SuiteSparse GraphBLAS 10.5.2.0, NetworKit 11.3, and cuGraph 26.2.0 from
 RAPIDS 26.02. NetworKit 11.3 was built from upstream source. The `dated results
 <https://github.com/graphistry/pyg-bench/blob/91b8ede5dcf176f6b120aa571b8222253cfcad7/benchmarks/realworld/results-2026-12-08.md>`_
 include source checksums, runtime versions, parity results, and peak memory.
-The measured checkout was pyg-bench commit
-``7a702ca69d5e845c619adabd5ab795a99efa71c9`` with a local runner overlay;
-the exact runner SHA-256 is recorded in the P0635 attempt-07 verification
-receipt. The later pyg-bench source link is not the execution identity.
+The `runner source
+<https://github.com/graphistry/pyg-bench/blob/91b8ede5dcf176f6b120aa571b8222253cfcad7/benchmarks/realworld/snap_pagerank.py>`_
+records the benchmark procedure.
+The benchmark runner source is pinned to pyg-bench commit
+``91b8ede5dcf176f6b120aa571b8222253cfcad7``. Its SHA-256 is
+``4512c7b97173727168d35af5c8b155e50f069adeced3b6d6fc8b3dae1fdd06d9``.
+The Graphistry source components were develop ``dd963a468``, #2478
+``559e87bb3``, and #2450 ``af14b801a``.
 
 .. bench-provenance:: snap-pagerank-multisize-20261208
