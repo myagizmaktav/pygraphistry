@@ -93,8 +93,9 @@ igraph. NetworKit uses ``tol=1e-10``; the other iterative backends use
      - :bench:`snap.pagerank.com_youtube.cugraph.warm_median`
 
 GraphBLAS had the fastest CPU warm time on ca-AstroPh and com-Youtube. cuGraph
-was fastest overall on com-Youtube. Conversion was excluded from the warm-call
-measurement. The cuGraph conversion and algorithm both ran on the GPU.
+had the shortest warm time of the five backends on com-Youtube. Conversion was
+excluded from the warm-call measurement. The cuGraph conversion and algorithm
+both ran on the GPU.
 
 The graphs are SNAP's `ego-Facebook
 <https://snap.stanford.edu/data/egonets-Facebook.html>`_, `ca-AstroPh
