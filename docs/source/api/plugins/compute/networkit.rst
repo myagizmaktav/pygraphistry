@@ -476,7 +476,7 @@ Convert a graph, compute PageRank, or use sampled betweenness on larger graphs:
        params={"alpha": 0.2, "k": 2}  # Raise k for longer paths.
    )
    spectral = g.compute_networkit(
-       "spectral_partitioner", directed=False, params={"count": 2}
+       "spectral_partitioner", directed=False, params={"count": 1}  # Raise count for larger graphs.
    )
 
 For Polars input, results keep Polars frames:
