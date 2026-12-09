@@ -112,15 +112,14 @@ com-Youtube at ICDM 2012. The compressed source checksums are:
 The ca-AstroPh source file contains mirrored records and self-loops. After
 collapsing mirrored edges and excluding self-loops, its undirected edge count
 matches the SNAP page.
-The SNAP pages provide citation guidance but do not state a reuse license.
-
 Runtime versions were igraph 1.0.0, SciPy 1.16.3, python-graphblas 2026.11.0
 with SuiteSparse GraphBLAS 10.5.2.0, NetworKit 11.3, and cuGraph 26.2.0 from
 RAPIDS 26.02. NetworKit 11.3 was built from upstream source. The `dated results
 <https://github.com/graphistry/pyg-bench/blob/91b8ede5dcf176f6b120aa571b8222253cfcad7/benchmarks/realworld/results-2026-12-08.md>`_
 include source checksums, runtime versions, parity results, and peak memory.
-The `runner source
-<https://github.com/graphistry/pyg-bench/blob/91b8ede5dcf176f6b120aa571b8222253cfcad7/benchmarks/realworld/snap_pagerank.py>`_
-records the benchmark procedure.
+The measured checkout was pyg-bench commit
+``7a702ca69d5e845c619adabd5ab795a99efa71c9`` with a local runner overlay;
+the exact runner SHA-256 is recorded in the P0635 attempt-07 verification
+receipt. The later pyg-bench source link is not the execution identity.
 
 .. bench-provenance:: snap-pagerank-multisize-20261208
